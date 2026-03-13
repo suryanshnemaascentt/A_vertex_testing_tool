@@ -1,0 +1,138 @@
+{
+  "goal": "login and create project",
+  "url": "http://localhost:3000",
+  "result": "FAIL",
+  "reason": "Browser was closed unexpectedly",
+  "started_at": "2026-03-12T17:05:44.682558",
+  "ended_at": "2026-03-12T17:08:19.701222",
+  "duration_sec": 155.02,
+  "total_steps": 14,
+  "steps": [
+    {
+      "step": 1,
+      "timestamp": "17:05:49",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 2,
+      "timestamp": "17:05:52",
+      "action": "click",
+      "selector": "#idSIButton9",
+      "text": "",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=d27lYabDJic1-MrWxjTpOiLIUwjBiPTc-ydgjEsbd4w&code_challenge_method=S256&state=hr7cNktMUZlJOjDYCHpmnzq-0Z_wGPyj4wenleHTbM8&sso_reload=true",
+      "success": true
+    },
+    {
+      "step": 3,
+      "timestamp": "17:05:55",
+      "action": "type",
+      "selector": "#i0118",
+      "text": "Sn94948988@",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=d27lYabDJic1-MrWxjTpOiLIUwjBiPTc-ydgjEsbd4w&code_challenge_method=S256&state=hr7cNktMUZlJOjDYCHpmnzq-0Z_wGPyj4wenleHTbM8&sso_reload=true",
+      "success": true
+    },
+    {
+      "step": 4,
+      "timestamp": "17:06:07",
+      "action": "click",
+      "selector": "#idSIButton9",
+      "text": "",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=d27lYabDJic1-MrWxjTpOiLIUwjBiPTc-ydgjEsbd4w&code_challenge_method=S256&state=hr7cNktMUZlJOjDYCHpmnzq-0Z_wGPyj4wenleHTbM8&sso_reload=true",
+      "success": true
+    },
+    {
+      "step": 5,
+      "timestamp": "17:06:18",
+      "action": "click",
+      "selector": "#KmsiCheckboxField",
+      "text": "",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/login",
+      "success": true
+    },
+    {
+      "step": 6,
+      "timestamp": "17:06:30",
+      "action": "click",
+      "selector": "#idSIButton9",
+      "text": "",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/login",
+      "success": true
+    },
+    {
+      "step": 7,
+      "timestamp": "17:07:17",
+      "action": "click",
+      "selector": "button:has-text('View Projects')",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 8,
+      "timestamp": "17:07:26",
+      "action": "navigate",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": false
+    },
+    {
+      "step": 9,
+      "timestamp": "17:07:34",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/projects/",
+      "success": true
+    },
+    {
+      "step": 10,
+      "timestamp": "17:07:44",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/projects/",
+      "success": true
+    },
+    {
+      "step": 11,
+      "timestamp": "17:07:54",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/projects/",
+      "success": true
+    },
+    {
+      "step": 12,
+      "timestamp": "17:08:04",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/projects/",
+      "success": true
+    },
+    {
+      "step": 13,
+      "timestamp": "17:08:14",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/projects/",
+      "success": true
+    },
+    {
+      "step": 14,
+      "timestamp": "17:08:19",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/projects/",
+      "success": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "goal": "login and create project",
+  "url": "http://localhost:3000/",
+  "result": "FAIL",
+  "reason": "Browser was closed unexpectedly",
+  "started_at": "2026-03-12T15:37:11.306947",
+  "ended_at": "2026-03-12T15:37:11.637329",
+  "duration_sec": 0.33,
+  "total_steps": 0,
+  "steps": []
+}

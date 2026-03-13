@@ -1,0 +1,111 @@
+{
+  "goal": "login and create project",
+  "url": "http://localhost:3000/",
+  "result": "FAIL",
+  "reason": "Browser was closed unexpectedly",
+  "started_at": "2026-03-12T16:04:52.644639",
+  "ended_at": "2026-03-12T16:05:14.767072",
+  "duration_sec": 22.12,
+  "total_steps": 11,
+  "steps": [
+    {
+      "step": 1,
+      "timestamp": "16:04:56",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "http://localhost:3000/",
+      "success": false
+    },
+    {
+      "step": 2,
+      "timestamp": "16:04:57",
+      "action": "click",
+      "selector": "#idSIButton9",
+      "text": "",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=mJhERN_6DSEPC_xCGygYfcDQUsSDsS7Jt6omFHF0A1s&code_challenge_method=S256&state=BqZQCu_VxEwOZBx-362xZ_wajvxo-YyDZeStUpTePZE&sso_reload=true",
+      "success": true
+    },
+    {
+      "step": 3,
+      "timestamp": "16:04:59",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=mJhERN_6DSEPC_xCGygYfcDQUsSDsS7Jt6omFHF0A1s&code_challenge_method=S256&state=BqZQCu_VxEwOZBx-362xZ_wajvxo-YyDZeStUpTePZE&sso_reload=true",
+      "success": true
+    },
+    {
+      "step": 4,
+      "timestamp": "16:05:01",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=mJhERN_6DSEPC_xCGygYfcDQUsSDsS7Jt6omFHF0A1s&code_challenge_method=S256&state=BqZQCu_VxEwOZBx-362xZ_wajvxo-YyDZeStUpTePZE&sso_reload=true",
+      "success": true
+    },
+    {
+      "step": 5,
+      "timestamp": "16:05:03",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=mJhERN_6DSEPC_xCGygYfcDQUsSDsS7Jt6omFHF0A1s&code_challenge_method=S256&state=BqZQCu_VxEwOZBx-362xZ_wajvxo-YyDZeStUpTePZE&sso_reload=true",
+      "success": true
+    },
+    {
+      "step": 6,
+      "timestamp": "16:05:05",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=mJhERN_6DSEPC_xCGygYfcDQUsSDsS7Jt6omFHF0A1s&code_challenge_method=S256&state=BqZQCu_VxEwOZBx-362xZ_wajvxo-YyDZeStUpTePZE&sso_reload=true",
+      "success": true
+    },
+    {
+      "step": 7,
+      "timestamp": "16:05:07",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=mJhERN_6DSEPC_xCGygYfcDQUsSDsS7Jt6omFHF0A1s&code_challenge_method=S256&state=BqZQCu_VxEwOZBx-362xZ_wajvxo-YyDZeStUpTePZE&sso_reload=true",
+      "success": true
+    },
+    {
+      "step": 8,
+      "timestamp": "16:05:09",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=mJhERN_6DSEPC_xCGygYfcDQUsSDsS7Jt6omFHF0A1s&code_challenge_method=S256&state=BqZQCu_VxEwOZBx-362xZ_wajvxo-YyDZeStUpTePZE&sso_reload=true",
+      "success": true
+    },
+    {
+      "step": 9,
+      "timestamp": "16:05:11",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=mJhERN_6DSEPC_xCGygYfcDQUsSDsS7Jt6omFHF0A1s&code_challenge_method=S256&state=BqZQCu_VxEwOZBx-362xZ_wajvxo-YyDZeStUpTePZE&sso_reload=true",
+      "success": true
+    },
+    {
+      "step": 10,
+      "timestamp": "16:05:13",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=mJhERN_6DSEPC_xCGygYfcDQUsSDsS7Jt6omFHF0A1s&code_challenge_method=S256&state=BqZQCu_VxEwOZBx-362xZ_wajvxo-YyDZeStUpTePZE&sso_reload=true",
+      "success": true
+    },
+    {
+      "step": 11,
+      "timestamp": "16:05:14",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=mJhERN_6DSEPC_xCGygYfcDQUsSDsS7Jt6omFHF0A1s&code_challenge_method=S256&state=BqZQCu_VxEwOZBx-362xZ_wajvxo-YyDZeStUpTePZE&sso_reload=true",
+      "success": false
+    }
+  ]
+}

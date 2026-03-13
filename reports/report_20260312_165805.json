@@ -1,0 +1,264 @@
+{
+  "goal": "login and create project",
+  "url": "http://localhost:3000",
+  "result": "FAIL",
+  "reason": "Browser was closed unexpectedly",
+  "started_at": "2026-03-12T16:52:48.599524",
+  "ended_at": "2026-03-12T16:58:05.861443",
+  "duration_sec": 317.26,
+  "total_steps": 28,
+  "steps": [
+    {
+      "step": 1,
+      "timestamp": "16:52:52",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 2,
+      "timestamp": "16:52:56",
+      "action": "click",
+      "selector": "#idSIButton9",
+      "text": "",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=599TYYUeJ7GslO5xvb_VxLxyptgeRg-Go5main0yP3k&code_challenge_method=S256&state=p6ZkSMJ-HRIuy6iePff8C9dG1NVVj5S32FUXVFuDKvI&sso_reload=true",
+      "success": true
+    },
+    {
+      "step": 3,
+      "timestamp": "16:52:59",
+      "action": "type",
+      "selector": "#i0118",
+      "text": "Sn94948988@",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=599TYYUeJ7GslO5xvb_VxLxyptgeRg-Go5main0yP3k&code_challenge_method=S256&state=p6ZkSMJ-HRIuy6iePff8C9dG1NVVj5S32FUXVFuDKvI&sso_reload=true",
+      "success": true
+    },
+    {
+      "step": 4,
+      "timestamp": "16:53:10",
+      "action": "click",
+      "selector": "#idSIButton9",
+      "text": "",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=599TYYUeJ7GslO5xvb_VxLxyptgeRg-Go5main0yP3k&code_challenge_method=S256&state=p6ZkSMJ-HRIuy6iePff8C9dG1NVVj5S32FUXVFuDKvI&sso_reload=true",
+      "success": true
+    },
+    {
+      "step": 5,
+      "timestamp": "16:53:22",
+      "action": "click",
+      "selector": "#KmsiCheckboxField",
+      "text": "",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/login",
+      "success": true
+    },
+    {
+      "step": 6,
+      "timestamp": "16:53:33",
+      "action": "click",
+      "selector": "#idSIButton9",
+      "text": "",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/login",
+      "success": true
+    },
+    {
+      "step": 7,
+      "timestamp": "16:54:21",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 8,
+      "timestamp": "16:54:32",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 9,
+      "timestamp": "16:54:42",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 10,
+      "timestamp": "16:54:53",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 11,
+      "timestamp": "16:55:04",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 12,
+      "timestamp": "16:55:15",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 13,
+      "timestamp": "16:55:26",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 14,
+      "timestamp": "16:55:37",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 15,
+      "timestamp": "16:55:48",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 16,
+      "timestamp": "16:55:59",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 17,
+      "timestamp": "16:56:10",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 18,
+      "timestamp": "16:56:21",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 19,
+      "timestamp": "16:56:32",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 20,
+      "timestamp": "16:56:43",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 21,
+      "timestamp": "16:56:54",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 22,
+      "timestamp": "16:57:05",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 23,
+      "timestamp": "16:57:16",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 24,
+      "timestamp": "16:57:27",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 25,
+      "timestamp": "16:57:38",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 26,
+      "timestamp": "16:57:49",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 27,
+      "timestamp": "16:58:00",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 28,
+      "timestamp": "16:58:05",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": false
+    }
+  ]
+}

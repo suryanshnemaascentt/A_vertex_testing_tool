@@ -1,0 +1,264 @@
+{
+  "goal": "login and create project",
+  "url": "http://localhost:3000/",
+  "result": "FAIL",
+  "reason": "Browser was closed unexpectedly",
+  "started_at": "2026-03-12T15:38:05.970082",
+  "ended_at": "2026-03-12T15:38:42.253954",
+  "duration_sec": 36.28,
+  "total_steps": 28,
+  "steps": [
+    {
+      "step": 1,
+      "timestamp": "15:38:09",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "http://localhost:3000/",
+      "success": false
+    },
+    {
+      "step": 2,
+      "timestamp": "15:38:11",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 3,
+      "timestamp": "15:38:12",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 4,
+      "timestamp": "15:38:13",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 5,
+      "timestamp": "15:38:15",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 6,
+      "timestamp": "15:38:16",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 7,
+      "timestamp": "15:38:17",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 8,
+      "timestamp": "15:38:18",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 9,
+      "timestamp": "15:38:20",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 10,
+      "timestamp": "15:38:21",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 11,
+      "timestamp": "15:38:22",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 12,
+      "timestamp": "15:38:23",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 13,
+      "timestamp": "15:38:24",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 14,
+      "timestamp": "15:38:26",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 15,
+      "timestamp": "15:38:27",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 16,
+      "timestamp": "15:38:28",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 17,
+      "timestamp": "15:38:29",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 18,
+      "timestamp": "15:38:30",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 19,
+      "timestamp": "15:38:32",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 20,
+      "timestamp": "15:38:33",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 21,
+      "timestamp": "15:38:34",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 22,
+      "timestamp": "15:38:35",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 23,
+      "timestamp": "15:38:36",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 24,
+      "timestamp": "15:38:38",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 25,
+      "timestamp": "15:38:39",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 26,
+      "timestamp": "15:38:40",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 27,
+      "timestamp": "15:38:41",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    },
+    {
+      "step": 28,
+      "timestamp": "15:38:42",
+      "action": "wait",
+      "selector": "",
+      "text": "",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=ne81kN0T75hblUqijs8t539Kxsw9jm7kvwn9N9MCyBk&code_challenge_method=S256&state=DK6ZpawZkN4VRCTVpWd1S5jYVeAad7dcQAe3yv1z_8U&sso_reload=true",
+      "success": false
+    }
+  ]
+}

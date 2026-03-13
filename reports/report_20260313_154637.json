@@ -1,0 +1,102 @@
+{
+  "goal": "login and create project",
+  "url": "http://localhost:3000",
+  "result": "PASS",
+  "reason": "Project 'AutoProject_154601' visible in DOM",
+  "started_at": "2026-03-13T15:44:09.104445",
+  "ended_at": "2026-03-13T15:46:37.472421",
+  "duration_sec": 148.37,
+  "total_steps": 10,
+  "steps": [
+    {
+      "step": 1,
+      "timestamp": "15:44:13",
+      "action": "type",
+      "selector": "#i0116",
+      "text": "suryansh.nema@ascentt.com",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 2,
+      "timestamp": "15:44:16",
+      "action": "click",
+      "selector": "#idSIButton9",
+      "text": "",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=YY5Hjfq8n-ZiAGSl_utZnGzp2Wz0eAI_hoGtSZ9_CrQ&code_challenge_method=S256&state=ZaI7l5mdRCsGno4RWctkuZmoqcWknh1lcuilQj-sSYQ&sso_reload=true",
+      "success": true
+    },
+    {
+      "step": 3,
+      "timestamp": "15:44:20",
+      "action": "type",
+      "selector": "#i0118",
+      "text": "Sn94948988@",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=YY5Hjfq8n-ZiAGSl_utZnGzp2Wz0eAI_hoGtSZ9_CrQ&code_challenge_method=S256&state=ZaI7l5mdRCsGno4RWctkuZmoqcWknh1lcuilQj-sSYQ&sso_reload=true",
+      "success": true
+    },
+    {
+      "step": 4,
+      "timestamp": "15:44:31",
+      "action": "click",
+      "selector": "#idSIButton9",
+      "text": "",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/oauth2/v2.0/authorize?client_id=f6504864-057b-40b4-a813-828a60807a0f&response_type=code&redirect_uri=http://localhost:8000/auth/callback&scope=openid%20profile%20email%20User.Read&response_mode=query&code_challenge=YY5Hjfq8n-ZiAGSl_utZnGzp2Wz0eAI_hoGtSZ9_CrQ&code_challenge_method=S256&state=ZaI7l5mdRCsGno4RWctkuZmoqcWknh1lcuilQj-sSYQ&sso_reload=true",
+      "success": true
+    },
+    {
+      "step": 5,
+      "timestamp": "15:44:43",
+      "action": "click",
+      "selector": "#KmsiCheckboxField",
+      "text": "",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/login",
+      "success": true
+    },
+    {
+      "step": 6,
+      "timestamp": "15:44:54",
+      "action": "click",
+      "selector": "#idSIButton9",
+      "text": "",
+      "url": "https://login.microsoftonline.com/19220479-e2a8-4137-9aec-956ada3f2bd5/login",
+      "success": true
+    },
+    {
+      "step": 7,
+      "timestamp": "15:45:42",
+      "action": "click",
+      "selector": "button:has-text('View Projects')",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 8,
+      "timestamp": "15:45:51",
+      "action": "click",
+      "selector": "#new-project-button",
+      "text": "",
+      "url": "http://localhost:3000/",
+      "success": true
+    },
+    {
+      "step": 9,
+      "timestamp": "15:46:01",
+      "action": "fill_form",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/projects/",
+      "success": true
+    },
+    {
+      "step": 10,
+      "timestamp": "15:46:37",
+      "action": "done",
+      "selector": "",
+      "text": "",
+      "url": "http://localhost:3000/projects/",
+      "success": null
+    }
+  ]
+}
